@@ -1,0 +1,17 @@
+PDF / Text / Oncology Docs
+        ↓
+Document Loader
+        ↓
+Text Splitter
+        ↓
+Embeddings (HF / OpenAI)
+        ↓
+Vector DB (FAISS)
+        ↓
+Retriever
+        ↓
+LLM
+        ↓
+Guardrails (medical safety, hallucination control)
+        ↓
+Final Answer
